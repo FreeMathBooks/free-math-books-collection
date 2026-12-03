@@ -1,65 +1,66 @@
-# 📚 Free Computational Geometry Books & Textbook Repository
+# 📚 Free Analytic Geometry Books & Textbook Repository
 
-![Computational-Geometry Image](/Books/Computational-Geometry.jpg)
+![Analytic-Geometry Image](/Books/Analytic-Geometry.jpg)
 
-Welcome to the **Computational Geometry Collection** by Free Mathematics Books.
+Welcome to the **Analytic Geometry Collection** by Free Mathematics Books.
 
-This repository provides a curated selection of free Computational Geometry textbooks, algorithmic references, and supplementary resources covering art gallery theorems and visibility algorithms, combinatorial and geometric computing platforms, computational algebraic geometry, and mathematical visualization.
+This repository provides a curated selection of free Analytic Geometry textbooks, coordinate guides, reference manuals, and supplementary resources covering plane coordinate geometry, lines and conic sections, coordinate transformations, solid and three-dimensional space geometry, quadric surfaces, and combined analytic geometry and calculus.
 
-Resources are organized into subject-based groups to help students, educators, researchers, and independent learners find relevant references for algorithms, graphics, and mathematical computation.
+Resources are organized into subject-based groups to help students, educators, researchers, and independent learners find relevant materials for coursework, problem solving, and self-study.
 
 Each entry identifies the available book, its author, and a link to its corresponding resource page.
 
-📖 **[Explore the Complete Computational Geometry Collection](https://freemathematicsbooks.com/A.aspx?Id=Computational-Geometry&utm_source=github&utm_medium=referral&utm_campaign=Computational-Geometry&utm_content=introduction)**
+📖 **[Explore the Complete Analytic Geometry Collection](https://freemathematicsbooks.com/A.aspx?Id=Analytic-Geometry&utm_source=github&utm_medium=referral&utm_campaign=Analytic-Geometry&utm_content=introduction)**
 
 📚 **[Explore the Complete Geometry & Topology Collection](https://freemathematicsbooks.com/A.aspx?Id=Geometry&utm_source=github&utm_medium=referral&utm_campaign=Geometry&utm_content=introduction)**
 
 ---
 
-## 📖 Curated Computational Geometry Book Catalogue
+## 📖 Curated Analytic Geometry Book Catalogue
 
-The following textbooks and resources are organized into three groups according to their algorithmic focus, computational tools, and geometric applications.
+The following textbooks and resources are organized into two groups according to their dimensional scope, calculus integration, and geometric focus.
 
-### 1. 📐 Geometric Algorithms & Computing Platforms
+### 1. 📗 Plane, Unified & Combined Analytic Geometry
 
-Foundational texts and software/algorithmic platforms for polygons, visibility, and geometric data structures.
+Textbooks covering two-dimensional coordinate geometry, unified plane and solid courses, and analytic geometry integrated with calculus.
 
-- 📖 **[Art Gallery Theorems and Algorithms — Joseph O'Rourke](https://freemathematicsbooks.com/B.aspx?FileName=Art-Gallery-Theorems-Algorithms--Joseph-ORourke&utm_source=github&utm_medium=referral&utm_campaign=Computational-Geometry&utm_content=book-catalogue)**
+- 📖 **[Analytic Geometry — Lewis Parker Siceloff, George Wentworth & David Eugene Smith](https://freemathematicsbooks.com/B.aspx?FileName=Analytic-Geometry--LP-Siceloff&utm_source=github&utm_medium=referral&utm_campaign=Analytic-Geometry&utm_content=book-catalogue)**
 
-Covers art gallery guard placement bounds, polygon decompositions, visibility problems, and combinatorial/algorithmic proofs in computational geometry.
+Clear introductory text covering plane and solid coordinate geometry, loci, conic sections, and standard equations.
 
-- 📖 **[LEDA: Platform for Combinatorial & Geometric Computing — Mehlhorn & Naher](https://freemathematicsbooks.com/B.aspx?FileName=LEDA-Platform-Geometric-Computing--Mehlhorn--Naher&utm_source=github&utm_medium=referral&utm_campaign=Computational-Geometry&utm_content=book-catalogue)**
+- 📖 **[Analytic Geometry and Calculus — Frederick S. Woods & Frederick H. Bailey](https://freemathematicsbooks.com/B.aspx?FileName=Analytic-Geometry-Calculus--Frederick-Woods&utm_source=github&utm_medium=referral&utm_campaign=Analytic-Geometry&utm_content=book-catalogue)**
 
-Presents data types, algorithms, and software design principles for combinatorial and geometric computing with attention to exactness and implementation.
+Integrates plane and solid analytic geometry directly with differential and integral calculus methods.
 
----
+- 📖 **[Analytical Geometry of Two Dimensions — Charles Briot & Jean-Claude Bouquet](https://freemathematicsbooks.com/B.aspx?FileName=Elements-Analytical-Geometry-2D--Briot--Bouquet&utm_source=github&utm_medium=referral&utm_campaign=Analytic-Geometry&utm_content=book-catalogue)**
 
-### 2. 💻 Computational Algebraic Geometry
+Classic treatment of plane curves, conic sections, tangents, and higher plane curves using coordinate methods.
 
-Symbolic and computational approaches to polynomial ideals, varieties, and algebraic geometry software.
+- 📖 **[Elements of Analytical Geometry — Charles Davies](https://freemathematicsbooks.com/B.aspx?FileName=Elements-Analytical-Geometry--Charles-Davies&utm_source=github&utm_medium=referral&utm_campaign=Analytic-Geometry&utm_content=book-catalogue)**
 
-- 📖 **[Computations in Algebraic Geometry (Macaulay2) — David Eisenbud](https://freemathematicsbooks.com/B.aspx?FileName=Computations-Algebraic-Geometry-Macaulay2--David-Eisenbud&utm_source=github&utm_medium=referral&utm_campaign=Computational-Geometry&utm_content=book-catalogue)**
-
-Demonstrates computational techniques in algebraic geometry—including Gröbner bases, ideals, and varieties—using the Macaulay2 computer algebra system.
+Foundational course text developing plane and space analytic geometry with structured geometric problems.
 
 ---
 
-### 3. 🎨 Mathematical Graphics & Geometric Illustration
+### 2. 🧭 Solid & Space Analytic Geometry
 
-Practical guides to rendering curves, surfaces, and geometric diagrams programmatically.
+Dedicated texts focusing on three-dimensional spatial coordinates, surfaces, and solid analytic geometry.
 
-- 📖 **[Mathematical Illustrations: A Manual of Geometry and PostScript — Bill Casselman](https://freemathematicsbooks.com/B.aspx?FileName=Mathematical-Illustrations-Geometry-PostScript--Bill-Casselman&utm_source=github&utm_medium=referral&utm_campaign=Computational-Geometry&utm_content=book-catalogue)**
+- 📖 **[Analytic Geometry of Space — Virgil Snyder & C. H. Sisam](https://freemathematicsbooks.com/B.aspx?FileName=Analytic-Geometry-Space--Virgil-Snyder&utm_source=github&utm_medium=referral&utm_campaign=Analytic-Geometry&utm_content=book-catalogue)**
 
-Explains how to generate precise mathematical figures, curves, and geometric illustrations using PostScript programming.
+Focused treatment of three-dimensional space coordinates, planes, quadric surfaces, and twisted curves.
+
+- 📖 **[Plane and Solid Analytic Geometry — William Fogg Osgood & William Caspar Graustein](https://freemathematicsbooks.com/B.aspx?FileName=Plane-Solid-Analytic-Geometry--WF-Osgood&utm_source=github&utm_medium=referral&utm_campaign=Analytic-Geometry&utm_content=book-catalogue)**
+
+Comprehensive exposition of plane and solid analytic geometry with careful geometric and algebraic development.
 
 ---
 
 ## 📖 How to Choose a Resource
 
-- **Visibility, Polygons & Geometric Algorithms:** Start with *Art Gallery Theorems and Algorithms* by Joseph O'Rourke.
-- **Combinatorial & Geometric Data Structures:** Explore *LEDA: Platform for Combinatorial & Geometric Computing* by Mehlhorn & Naher for algorithmic design and implementation.
-- **Symbolic & Algebraic Geometry Computation:** Use *Computations in Algebraic Geometry (Macaulay2)* by David Eisenbud for computer-assisted algebraic geometry.
-- **Programmatic Mathematical Drawing:** Read *Mathematical Illustrations: A Manual of Geometry and PostScript* by Bill Casselman for creating high-precision geometric graphics.
+- **Plane Coordinates, Conics & Foundational Study:** Start with *Analytic Geometry* by Siceloff, Wentworth & Smith, *Analytical Geometry of Two Dimensions* by Briot & Bouquet, or *Elements of Analytical Geometry* by Charles Davies.
+- **Analytic Geometry with Calculus:** Choose *Analytic Geometry and Calculus* by Woods & Bailey when connecting coordinate curves and spatial geometry with differential and integral calculus.
+- **Three-Dimensional & Solid Analytic Geometry:** Read *Analytic Geometry of Space* by Snyder & Sisam or *Plane and Solid Analytic Geometry* by Osgood & Graustein for planes, quadric surfaces, and space coordinates.
 
 ---
 
@@ -67,11 +68,11 @@ Explains how to generate precise mathematical figures, curves, and geometric ill
 
 This collection includes resources covering the following topics:
 
-- Art Gallery Theorems, Guard Bounds, and Polygon Triangulation/Decomposition
-- Visibility Algorithms and Combinatorial Geometry
-- Combinatorial and Geometric Computing Data Types (LEDA)
-- Gröbner Bases and Computational Algebraic Geometry with Macaulay2
-- PostScript Programming and Mathematical Geometric Illustration
+- Plane Coordinates, Lines, Circles, and Loci
+- Conic Sections, Tangents, Higher Plane Curves, and Coordinate Transformations
+- Three-Dimensional Space Coordinates, Planes, and Lines in Space
+- Quadric Surfaces, Twisted Curves, and Solid Analytic Geometry
+- Connections Between Analytic Geometry and Differential/Integral Calculus
 
 ---
 
@@ -87,10 +88,10 @@ Suggestions and contributions are welcome!
 
 You can help improve this collection by:
 
-1. Suggesting freely accessible Computational Geometry textbooks and learning materials.
+1. Suggesting freely accessible Analytic Geometry textbooks and learning materials.
 2. Reporting broken or outdated book links.
 3. Correcting book titles, author names, or bibliographic details.
-4. Recommending relevant supplementary computational geometry resources.
+4. Recommending relevant supplementary analytic geometry resources.
 5. Improving the organization and documentation of the repository.
 
 **How to contribute:**
